@@ -1,6 +1,6 @@
-# 02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight
+# Case Study 02: Embodied-AI-VLA-Evaluation-and-Verified-Oversight
 
-# Case Study: Building Trustworthy Embodied AI — From Vision–Language–Action Evaluation to Verified Oversight
+# Building Trustworthy Embodied AI — From Vision–Language–Action Evaluation to Verified Oversight
 
 The emergence of Vision–Language–Action (VLA) models is creating new opportunities for embodied AI, enabling robotic systems to interpret visual environments, understand natural-language instructions and translate them into physical actions. Models such as RT-2, OpenVLA and π0 illustrate the growing potential of general-purpose embodied intelligence. However, the transition from impressive task demonstrations to dependable real-world operation raises a fundamental question: **how can we establish that an embodied AI system is not only capable of completing a task, but also behaves safely, consistently and predictably while doing so?**
 
