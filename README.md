@@ -1,1 +1,17 @@
 # 02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight
+
+# Case Study: Building Trustworthy Embodied AI — From Vision–Language–Action Evaluation to Verified Oversight
+
+The emergence of Vision–Language–Action (VLA) models is creating new opportunities for embodied AI, enabling robotic systems to interpret visual environments, understand natural-language instructions and translate them into physical actions. Models such as RT-2, OpenVLA and π0 illustrate the growing potential of general-purpose embodied intelligence. However, the transition from impressive task demonstrations to dependable real-world operation raises a fundamental question: **how can we establish that an embodied AI system is not only capable of completing a task, but also behaves safely, consistently and predictably while doing so?**
+
+This case study examines the different dimensions of building trustworthy embodied AI, connecting model capabilities with rigorous evaluation, independent verification and runtime safety oversight. It begins with the foundations of VLA systems, exploring how visual perception, language grounding, action generation and decision-making interact in embodied environments. It then considers the challenges of evaluating these systems, including benchmark reliability, reproducibility, robustness, rollout budgets and the limitations of conventional task-success metrics. Environments such as LIBERO and RoboCasa provide useful settings for examining how performance and safety can be assessed across diverse tasks and conditions.
+
+A central aspect is the distinction between successful task completion and safe execution. An agent may reach its intended goal while taking hazardous actions, violating operational constraints or exploiting weaknesses in its environment. Consequently, trustworthy evaluation must consider not only final outcomes but also the complete action trajectory, intermediate decisions and adherence to explicit safety requirements.
+
+The case study further explores independent verification as a means of establishing behavioural trust. This includes formal specification of safety properties, trajectory-level analysis, temporal logic, runtime monitoring and control barrier functions. It also examines an important practical distinction: verification using privileged simulator information versus monitoring mechanisms that can realistically operate during deployment, where observations may be incomplete and uncertainty unavoidable.
+
+Finally, the study considers how safety alignment and runtime oversight can constrain or intervene in an embodied agent's behaviour. Relevant approaches include constrained decision-making, reward-hacking prevention, action-level safeguards, fallback mechanisms and human supervision. These mechanisms are considered in relation to the trade-offs between safety, task effectiveness, responsiveness and operational cost.
+
+Taken together, these aspects establish a unified perspective on trustworthy embodied AI: one in which capability, evaluation integrity, independent verification and runtime control are treated as interconnected requirements. The broader objective is to move beyond demonstrating that a robotic system can perform a task towards establishing credible evidence that it can perform that task safely and reliably under realistic operating conditions.
+
+**Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.**
